@@ -1,7 +1,11 @@
 * Ajile is dead
 * https://www.youtube.com/watch?v=a-BOSpxYJ9M
+* Why scrum is so hard
+* https://www.youtube.com/watch?v=q3t8twm3aUk
+
 * Ajile
 * https://www.youtube.com/watch?v=NrHpXvDXVrw
+* https://www.youtube.com/watch?v=GE6lbPLEAzc
 * https://www.youtube.com/watch?v=lZx6FT0R3JE
 * https://www.youtube.com/watch?v=TxtWF0TEFZk
 * https://www.youtube.com/watch?v=-zDct5d2smY
