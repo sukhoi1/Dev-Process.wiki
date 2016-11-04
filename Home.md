@@ -40,5 +40,6 @@ Recycle:
 * Backlog cumulative flow diagram: https://youtu.be/QVBlnCTu9Ms?t=27m18s.
 * Story points: 1-3-5 vs. 1-2-3.
 * Is the backlog totally and completely isolated? Is it really a clarification or clarification and "its nice to have is well"? Prioritizing: garbage collection.
+* The culture of time estimations is one-half, but a destructive force: overtimes, doing useless things, leaving workarounds.
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
