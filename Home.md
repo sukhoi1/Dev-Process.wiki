@@ -29,8 +29,8 @@ Recycle:
 * https://www.youtube.com/watch?v=jaqiXSp-D8E
 * No Estimates
 * https://www.youtube.com/watch?v=QVBlnCTu9Ms
-* We do not know how to estimate until we have metrics;
-* Story points: storu points were invented to obfuscate duration (so that certain managers would not pressure the team over estimates, proving that story points add flexibility to hour estimation);
+* We do not know how to estimate until we have metrics. Metrics is subjective;
+* Story points: story points were invented to obfuscate duration (so that certain managers would not pressure the team over estimates, proving that story points add flexibility to hour estimation);
 * Approach 1. Better (see above). treat story points is as ambiguity degree: trivial, easy, normal, hard, herculean, don't know.
 * Approach 2. Worth (see above). The wrong way to treat story points is as 1 point ~ 4 hours, 2 point ~ a work day.
 * Velocity: the team can't change it's velocity (much). Velocity is a ratio: ideal time / actual time. Velocity depends on environment (and individual skills).
