@@ -30,5 +30,6 @@ Recycle:
 * No Estimates
 * https://www.youtube.com/watch?v=QVBlnCTu9Ms [+]
 * We are focusing on time rather than on what actually the program is doing. [7:25]
+* If you are doing ajile wrong: a story becomes equal to a functional requirements.
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
