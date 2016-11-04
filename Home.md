@@ -28,7 +28,6 @@ Recycle:
 * https://www.youtube.com/watch?v=sCCUEtjCpCs
 * https://www.youtube.com/watch?v=jaqiXSp-D8E
 * No Estimates
-* https://www.youtube.com/watch?v=QVBlnCTu9Ms
-
+* https://www.youtube.com/watch?v=QVBlnCTu9Ms [+]
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
