@@ -1,6 +1,9 @@
 * Ajile
+* https://www.youtube.com/watch?v=NrHpXvDXVrw
 * https://www.youtube.com/watch?v=lZx6FT0R3JE
 * https://www.youtube.com/watch?v=TxtWF0TEFZk
+* https://www.youtube.com/watch?v=-zDct5d2smY
+* https://www.youtube.com/watch?v=Z9QbYZh1YXY
 * Scrum 
 * https://www.youtube.com/watch?v=XU0llRltyFM
 * https://www.youtube.com/watch?v=KmrTbw0BV4Q
@@ -9,3 +12,4 @@
 * Kanban
 * https://www.youtube.com/watch?v=CKWvmiY7f_g
 * Waterfall
+* https://www.youtube.com/watch?v=9TycLR0TqFA
