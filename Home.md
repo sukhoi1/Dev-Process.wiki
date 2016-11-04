@@ -1,3 +1,8 @@
+Tools
+* Jira
+* Jenkins
+* TeamCity
+
 Recycle:
 * Ajile is dead
 * https://www.youtube.com/watch?v=a-BOSpxYJ9M
