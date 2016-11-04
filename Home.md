@@ -1,3 +1,5 @@
+* Ajile is dead
+* https://www.youtube.com/watch?v=a-BOSpxYJ9M
 * Ajile
 * https://www.youtube.com/watch?v=NrHpXvDXVrw
 * https://www.youtube.com/watch?v=lZx6FT0R3JE
