@@ -37,5 +37,6 @@ Recycle:
 * The wrong way to treat story points is as 1 point ~ 4 hours, 2 point ~ a work day.
 * Velocity: the team can't change it's velocity (much). Ideal time / actual time. Velocity depends on environment. Faster does always not mean better.
 * Backlog: 10% probably correct, 30% will definitely change based on wht we learn, all the rest is just "wild fantasy". [17m40s]
+* Backlog cumulative flow diagram: https://youtu.be/QVBlnCTu9Ms?t=27m18s.
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
