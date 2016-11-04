@@ -35,5 +35,6 @@ Recycle:
 * Story points were invented to obfuscate duration so thatcertain managers would not pressure the team over estimates. [9m58s]
 * The right way to treat story points is as ambiguity degree: trivial, easy, normal, hard, herculean, don't know.
 * The wrong way to treat story points is as 1 point ~ 4 hours, 2 point ~ a work day.
+* Velocity: the team can't change it's velocity (much). Ideal time / actual time. Velocity depends on environment. Faster does always not mean better.
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
