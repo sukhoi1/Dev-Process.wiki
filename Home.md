@@ -29,7 +29,6 @@ Recycle:
 * https://www.youtube.com/watch?v=jaqiXSp-D8E
 * No Estimates
 * https://www.youtube.com/watch?v=QVBlnCTu9Ms
-* 1 number estimate: correctness probability (20% of success that estimates are correct, ...);
 * We do not know how to estimate until we have metrics;
 * Story points were invented to obfuscate duration (so that certain managers would not pressure the team over estimates, proving that story points add flexibility to hour estimation);
 * Approach 1. Better (see above). treat story points is as ambiguity degree: trivial, easy, normal, hard, herculean, don't know.
