@@ -39,7 +39,7 @@ Recycle:
 * Backlog: 10% probably correct, 30% will definitely change based on wht we learn, all the rest is just "wild fantasy". [17m40s]
 * Backlog cumulative flow diagram: https://youtu.be/QVBlnCTu9Ms?t=27m18s.
 * Story points: 1-3-5 vs. 1-2-3.
-* Is the backlog totally and completely isolated? Is it really a clarification or clarification and "its nice to have is well"? Prioritizing: garbage collection.
+* Is the backlog totally and completely isolated? Is it really a clarification or clarification and "its nice to have as well"? Prioritizing: garbage collection.
 * The culture of time estimations is one-half, but a destructive force: overtimes, doing useless things, leaving workarounds.
 * Conclusions: story points is enough, it does not matter 1-2-3 vs. 1-3-5, do not convert a story point into hours. The most prioritized first. Lean development: time-dev, vs. time-boss.
 
