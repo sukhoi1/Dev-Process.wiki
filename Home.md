@@ -37,7 +37,7 @@ Recycle:
 * Story points were invented to obfuscate duration so thatcertain managers would not pressure the team over estimates. [9m58s]
 * The right way to treat story points is as ambiguity degree: trivial, easy, normal, hard, herculean, don't know.
 * The wrong way to treat story points is as 1 point ~ 4 hours, 2 point ~ a work day.
-* Velocity: the team can't change it's velocity (much). Ideal time / actual time. Velocity depends on environment. Faster does always not mean better.
+* Velocity: the team can't change it's velocity (much). Velocity is a ratio: Ideal time / actual time. Velocity depends on environment. Faster does always not mean better.
 * Backlog: 10% probably correct, 30% will definitely change based on wht we learn, all the rest is just "wild fantasy". [17m40s]
 * Backlog cumulative flow diagram: https://youtu.be/QVBlnCTu9Ms?t=27m18s.
 * Story points: 1-3-5 vs. 1-2-3.
