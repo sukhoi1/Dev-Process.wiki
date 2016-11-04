@@ -42,5 +42,6 @@ Recycle:
 Keep in mind:
 * It may occur that: we are focusing on time rather than on what actually the program is doing. [7:25]
 
-* Continuous Delivery
+* Continuous Delivery (jenkins vs. teamcity)
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
+* https://www.youtube.com/watch?v=vQSpztWcGmw
