@@ -31,6 +31,6 @@ Recycle:
 * https://www.youtube.com/watch?v=QVBlnCTu9Ms [+]
 * We are focusing on time rather than on what actually the program is doing. [7:25]
 * If you are doing ajile wrong: a story becomes equal to a functional requirements.
-* You do not have functional requirements in ajile systems. [8:45]
+* You do not have functional requirements in ajile systems, all that we have is "stories". [8:45]
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
