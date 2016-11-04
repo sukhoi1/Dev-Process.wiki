@@ -32,5 +32,6 @@ Recycle:
 * We are focusing on time rather than on what actually the program is doing. [7:25]
 * If you are doing ajile wrong: a story becomes equal to a functional requirements.
 * You do not have functional requirements in ajile systems, all that we have is "stories". [8:45]
+* Story points were invented to obfuscate duration so thatcertain managers would not pressure the team over estimates. [9m58s]
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
