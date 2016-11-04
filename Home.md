@@ -36,6 +36,6 @@ Recycle:
 * The right way to treat story points is as ambiguity degree: trivial, easy, normal, hard, herculean, don't know.
 * The wrong way to treat story points is as 1 point ~ 4 hours, 2 point ~ a work day.
 * Velocity: the team can't change it's velocity (much). Ideal time / actual time. Velocity depends on environment. Faster does always not mean better.
-* 10% probably correct, 30% will definitely change based on wht we learn, all the rest is just "wild fantasy". [17m40s]
+* Backlog: 10% probably correct, 30% will definitely change based on wht we learn, all the rest is just "wild fantasy". [17m40s]
 * Continuous Delivery
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
