@@ -1,3 +1,4 @@
+Recycle:
 * Ajile is dead
 * https://www.youtube.com/watch?v=a-BOSpxYJ9M
 * https://www.youtube.com/watch?v=ey3J5KSi1Fo
@@ -20,3 +21,11 @@
 * https://www.youtube.com/watch?v=CKWvmiY7f_g
 * Waterfall
 * https://www.youtube.com/watch?v=9TycLR0TqFA
+
+
+* Agile Estimation
+* https://www.youtube.com/watch?v=7nTxdl29ePY
+* https://www.youtube.com/watch?v=sCCUEtjCpCs
+* https://www.youtube.com/watch?v=jaqiXSp-D8E
+* No Estimates
+* https://www.youtube.com/watch?v=QVBlnCTu9Ms
