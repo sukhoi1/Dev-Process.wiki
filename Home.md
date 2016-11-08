@@ -51,5 +51,5 @@ Keep in mind:
 * https://www.youtube.com/watch?v=aoMfbgF2D_4
 * https://www.youtube.com/watch?v=vQSpztWcGmw
 
-Fun:
+Opinions:
 https://coding.abel.nu/2012/06/programmer-time-translation-table/
