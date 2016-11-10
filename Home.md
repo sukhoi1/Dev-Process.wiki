@@ -1,4 +1,14 @@
 Tools
+
+What is the difference between Scrum and Agile Development?
+Scrum is not a methodology. It simply provides structure, discipline and a framework for Agile development.
+http://stackoverflow.com/questions/11469358/what-is-the-difference-between-scrum-and-agile-development
+
+Scrum: https://en.wikipedia.org/wiki/Scrum_(software_development)
+Ajile manifesto: https://en.wikipedia.org/wiki/Agile_software_development#The_Agile_Manifesto
+
+https://www.google.by/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0ahUKEwj8wZubm5_QAhWEFSwKHZz-AasQFghBMAM&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FScrum_(software_development)&usg=AFQjCNE55stibmwzlHlmX52ItVBQRDUEKw&bvm=bv.138169073,d.bGg
+
 * Jira
 * Jenkins
 * TeamCity
