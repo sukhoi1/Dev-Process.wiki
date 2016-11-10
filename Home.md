@@ -1,3 +1,8 @@
+Books
+
+### Essential Scrum: A Practical Guide to the Most Popular Agile Process
+https://www.amazon.com/gp/product/0137043295/ref=pd_sbs_14_1?ie=UTF8&pd_rd_i=0137043295&pd_rd_r=36RVX0YFETWJH6RVWGBW&pd_rd_w=uImir&pd_rd_wg=1yYol&psc=1&refRID=36RVX0YFETWJH6RVWGBW
+
 Tools
 
 What is the difference between Scrum and Agile Development?
