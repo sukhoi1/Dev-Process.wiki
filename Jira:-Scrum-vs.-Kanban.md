@@ -12,8 +12,8 @@ Management methodologies:
 Differences Summary:
 
 | | Scrum | Kanban |
-|:---------:|:--------------------------------------------:|:------------------------:|
-| Artifacts | board, backlogs (+ prioritization), burndown | board |
+|:---------:|:--------------------------------------------:|:-------------------------:|
+| Artifacts | board, backlogs (+ prioritization), burndown | board (no prioritization) |
 | Iterations | + | - |
 | Estimations | + | - |
 | Changes | wait for new sprint | added as needed |
