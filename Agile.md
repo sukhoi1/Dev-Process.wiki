@@ -9,6 +9,7 @@
           * (2) Welcome changing requirements;
           * (4) Business people and developers must work together daily;
           * The best architectures, requirements, and designs emerge from self-organizing teams.
+     * Team (but competition): Team Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
      * Spirit (pace): 
           * (8) the sponsors, developers, and users should be able to maintain a constant pace indefinitely;
           * (11) self-organizing teams and initiatives: the best architectures, requirements, and designs emerge from 
@@ -16,6 +17,6 @@
           * (6) openness, reducing bareers: face-to-face conversation;
      * Reflection: 
           * (12) Retrospectives;
-     * Team (but competition): Team Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+
 
 http://agilemanifesto.org/principles.html
