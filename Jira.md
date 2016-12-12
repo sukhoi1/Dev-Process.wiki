@@ -6,3 +6,5 @@ Management methodologies:
 * Kanban - Agile process framework;
 * (mixed methodology) SCRUMBAN;
 * (mixed methodology) KANPLAN;
+
+<img src="http://image.slidesharecdn.com/scrumvsscrumban-110729180703-phpapp02/95/scrum-vs-kanban-15-638.jpg?cb=1477004583" width="565">
