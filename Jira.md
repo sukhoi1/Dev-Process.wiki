@@ -1,1 +1,8 @@
-### Jira
+* JIRA - tool developed by Australian Company Atlassian. It is used for bug tracking, issue tracking, and project management. The name "JIRA" is actually inherited from the Japanese word "Gojira" which means "Godzilla". 
+     * JIRA Software supports any agile project management methodology for software development.
+
+Management methodologies:
+* Scrum;
+* Kanban - Agile process framework;
+* (mixed methodology) SCRUMBAN;
+* (mixed methodology) KANPLAN;
