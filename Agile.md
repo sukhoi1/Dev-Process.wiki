@@ -9,7 +9,8 @@
           * (2) Welcome changing requirements;
           * (4) Business people and developers must work together daily;
           * The best architectures, requirements, and designs emerge from self-organizing teams.
-     * Team (but competition): Team Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+     * Team (but competition): 
+          * (5) Team Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
      * Spirit (pace): 
           * (8) the sponsors, developers, and users should be able to maintain a constant pace indefinitely;
           * (11) self-organizing teams and initiatives: the best architectures, requirements, and designs emerge from 
