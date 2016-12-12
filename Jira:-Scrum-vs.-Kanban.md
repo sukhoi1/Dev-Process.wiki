@@ -16,5 +16,5 @@ Differences Summary:
 | Artifacts | board, backlogs (+ prioritization), burndown | board |
 | Iterations | + | - |
 | Estimations | + | - |
-| Changes | wait for new sprint | do at once |
+| Changes | wait for new sprint | added as needed |
 | Impediments |  resolve at once | avoided |
