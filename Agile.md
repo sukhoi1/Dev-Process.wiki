@@ -5,8 +5,7 @@
           * (7) working software is the primary measure of progress;
           * (3) deliver working software frequently;
      * Requirements: (2) Welcome changing requirements;
-
-     * Business people and developers must work together daily;
+          * (4) Business people and developers must work together daily;
      * Spirit (pace): the sponsors, developers, and users should be able to maintain a constant pace indefinitely;
      * (12) Retrospectives;
 
