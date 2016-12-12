@@ -9,6 +9,11 @@ Management methodologies:
 
 <img src="http://image.slidesharecdn.com/scrumvsscrumban-110729180703-phpapp02/95/scrum-vs-kanban-15-638.jpg?cb=1477004583" width="565">
 
+Differences Summary:
 | | Scrum | Kanban |
 |:-:|:-:|:-:|
-|Iterations| + | - |
+| Artifacts | board, backlogs (+ prioritization), burndown | board |
+| Iterations | + | - |
+| Estimations | + | - |
+| Changes | wait for new sprint | do at once |
+| Impediments |  resolve at once | avoided |
