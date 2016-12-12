@@ -15,9 +15,6 @@
           * (8) the sponsors, developers, and users should be able to maintain a constant pace indefinitely;
           * (11) self-organizing teams and initiatives: the best architectures, requirements, and designs emerge from 
 **self-organizing teams**;
-          * (6) openness, reducing bareers: face-to-face conversation;
+          * (6) openness, reducing barriers: face-to-face conversation;
      * Reflection: 
-          * (12) Retrospectives;
-
-
-http://agilemanifesto.org/principles.html
+          * (12) Retrospectives.
