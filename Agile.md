@@ -7,8 +7,10 @@
      * Requirements: (2) Welcome changing requirements;
           * (4) Business people and developers must work together daily;
           * The best architectures, requirements, and designs emerge from self-organizing teams.
-     * Spirit (pace): (8) the sponsors, developers, and users should be able to maintain a constant pace indefinitely;
+     * Spirit (pace): 
+          * (8) the sponsors, developers, and users should be able to maintain a constant pace indefinitely;
+          * (11) self-organizing teams and initiatives: the best architectures, requirements, and designs emerge from **self-organizing teams**;
      * Reflection: 
-          * (11, 12) Retrospectives;
+          * (12) Retrospectives;
 
 http://agilemanifesto.org/principles.html
