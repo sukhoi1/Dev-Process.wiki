@@ -2,6 +2,7 @@
      * JIRA Software supports any agile project management methodology for software development.
 
 * JIRA: Workflows 
+
 <img src="http://mmcneil.com/wp-content/uploads/2015/01/Initiative-Workflow-1024x468.png" width="500">
 
 Management methodologies:
